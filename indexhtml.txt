@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Section</title>
+
+  <link rel="stylesheet" type="text/css" href="style.css" />
+  <link rel="stylesheet" type="text/css" href="contact.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="nav"> 
+    <span>My Personal Portfolio</span>
+    <ul>
+      <li class="active"><a href="#">Home</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+      <li><a href="hobby.html">Hobby</a></li>    
+      <li><a href="mygallery.html">My Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="contact-container">
+      <!-- LEFT SIDE -->
+      <div class="contact-info">
+        <p style="text-align: justify;">
+          I'm glad you've visited my personal portfolio website. If you have any
+          questions, suggestions, or would like to collaborate, please feel free
+          to contact me through this form. I will reply to your message as soon as possible.
+        </p>
+        <div class="contact-details">
+          <p><i class="fa-solid fa-paper-plane"></i> @Hero_uchu</p>
+          <p><i class="fa-solid fa-phone"></i> 09939438132</p>
+          <p><i class="fa-solid fa-envelope-open-text"></i> alexanderprincehero@gmail.com</p>
+          <p><i class="fa-brands fa-tiktok"></i> @her_ouchu</p>
+        </div>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/her_o.uchu/" class="icon"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/Her.ouchu" class="icon"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://www.tiktok.com/@her_ouchu" class="icon"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://web.telegram.org/a/?account=2" class="icon"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="contact-form">
+        <form id="contactForm" action="https://formsubmit.co/bisdeeydummya@gmail.com"  method="POST">
+  <input type="hidden" name="access_key" value="ff81da49-56e5-4bb7-abab-2a5836c2c42e">
+
+  <input type="text" name="Full Name" placeholder="Enter Your Name"  class="contact-inputs" required />
+<input type="email" name="Email Address" placeholder="Enter Your Email"  class="contact-inputs" required />
+<textarea name="Message" rows="5" placeholder="Enter Your Message"  class="contact-inputs" required></textarea>
+
+  <button type="submit">Submit</button>
+</form>
+      </div>
+    </div>
+  </section>
+    
+ <script type="text/javascript" src="script.js"></script>
+ <script type="text/javascript" src="contact.js"></script>
+
+ 
+</body>
+
+</html>
